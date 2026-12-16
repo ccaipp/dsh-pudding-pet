@@ -9,7 +9,7 @@
 **从 GitHub**：
 
 ```sh
-git clone https://github.com/oldcc/dsh-pudding-pet.git
+git clone https://github.com/ccaipp/dsh-pudding-pet.git
 dsh plugin --profile desktop add ./dsh-pudding-pet
 ```
 

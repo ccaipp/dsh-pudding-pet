@@ -19,10 +19,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/oldcc/dsh-pudding-pet.git"
+    "url": "https://github.com/ccaipp/dsh-pudding-pet.git"
   },
-  "homepage": "https://github.com/oldcc/dsh-pudding-pet#readme",
+  "homepage": "https://github.com/ccaipp/dsh-pudding-pet#readme",
   "bugs": {
-    "url": "https://github.com/oldcc/dsh-pudding-pet/issues"
+    "url": "https://github.com/ccaipp/dsh-pudding-pet/issues"
   }
 }
