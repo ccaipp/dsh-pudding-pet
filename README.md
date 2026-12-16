@@ -8,6 +8,18 @@
 
 > 十个状态的实机示意：待机 / 思考中 / 疲惫 / 等审批 / 翻肚皮 / 开心 / 睡觉 / 气鼓鼓 / 无欲无求 / 呆萌
 
+### 界面截图
+
+| 点脸 · 气鼓鼓 | 右键 · 设置面板 |
+|---|---|
+| ![气鼓鼓](assets/screens/puff.png) | ![设置面板](assets/screens/menu.png) |
+
+| 多任务 · 角标与清单 | 等审批 · 举牌 |
+|---|---|
+| ![任务清单](assets/screens/tasks.png) | ![等审批](assets/screens/wait.png) |
+
+> 截图由插件真实的 `lib/client.js` 组件渲染（测试页模拟会话状态），与 DSH 内实际显示一致。
+
 ## 安装
 
 **从 GitHub**：
