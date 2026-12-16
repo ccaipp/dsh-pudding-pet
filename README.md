@@ -31,7 +31,7 @@ dsh plugin --profile desktop add ./dsh-pudding-pet
 
 也可以在 DSH 插件页选择「从文件夹安装」，指向克隆下来的目录。
 
-**从 npm（发布后）**：`dsh plugin --profile desktop add dsh-pudding-pet`
+**从 npm**：`dsh plugin --profile desktop add dsh-pudding-pet`（最新版本 0.1.0）
 
 装好后刷新页面（或重启 DSH）即可看到右下角的布丁。
 
