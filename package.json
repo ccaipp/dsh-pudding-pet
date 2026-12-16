@@ -2,7 +2,6 @@
   "name": "dsh-pudding-pet",
   "version": "0.1.0",
   "description": "布丁 · DSH 桌面宠物插件：跟着会话状态变表情的英短银渐层",
-  "private": true,
   "type": "module",
   "main": "lib/index.js",
   "exports": {
